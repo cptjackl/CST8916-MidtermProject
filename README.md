@@ -46,7 +46,10 @@ flowchart LR
     WebSocket --> Chat[Chat Service]
     Chat --> Database[(Chat Database)]
 ```
-
+### Contribution Statement: 
+- Azubair Dawd: Section 2
+- Jack Loder: Section 3,4 and presentation
+- Tyler Tsang: Section 1
 
 References: 
 - The Postman Team. (2025, November 25). WebSockets vs HTTP: Key differences explained. Postman Blog. https://blog.postman.com/websockets-vs-http-key-differences-explained/
