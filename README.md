@@ -31,8 +31,8 @@ One of the main advantages of WebSocket is that they reduce the need for repeate
 
 ```mermaid
 flowchart LR
-    Customer[Customer Client] <--> WebSocket[WebSocket Server]
-    Agent[Support Agent Client] <--> WebSocket
+    User1[User 1 Client] <--> WebSocket[WebSocket Server]
+    User2[User 2 Client] <--> WebSocket
     WebSocket --> Chat[Chat Service]
     Chat --> Database[(Chat Database)]
 ```
