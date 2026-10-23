@@ -19,8 +19,6 @@ GraphQL allows users to request all the data they need through a single endpoint
 
 For this kind of application, they can also be used together to retrieve and update information for the user based on what the user wants. Examples of where this could be used to get data requests are when a user needs to log into the system, and REST can be used to retrieve the user's account settings, as it would only happen one time when the user first logs in. GraphQL can then be used when the user opens a conversation where a query can be made to retrieve the conversation's messages, sender's information, and the user's information. Then, when a message is attempting to be sent, the GraphQL mutation can be made to send the information to the server to then be delivered to the recipient.
 
-
-
 ### Section 2 - WebSockets for Real-time Communication
 
 A real time application requires users to send and receive messages without constantly needing to refresh the page. Without real time communication, the application might have to check the server every couple seconds to see if a new message has arrived. WebSockets can solve this by allowing a continuous two way communication between the client and server. Unlike in traditional HTTP requests, which follow a request and response model, WebSocket's establish a persistent connection that allows both sides to exchange messages whenever necessary. 
@@ -41,10 +39,10 @@ Using REST or GraphQL as the primary communication method would be less suitable
 
 ```mermaid
 flowchart LR
-    User1[User 1 Client] <--> WebSocket[WebSocket Server]
-    User2[User 2 Client] <--> WebSocket
-    WebSocket --> Chat[Chat Service]
-    Chat --> Database[(Chat Database)]
+    User1[User 1 Client] <-->|Messages, typing, and status updates| WebSocket[Node.js and Express<br/>WebSocket Server]
+    User2[User 2 Client] <-->|Messages, typing, and status updates| WebSocket
+    WebSocket <-->|Routes chat events| Chat[Node.js and Express<br/>Chat Service]
+    Chat <-->|Stores and retrieves messages| Database[(Chat Database)]
 ```
 ### Contribution Statement: 
 - Azubair Dawd: Section 2
@@ -54,3 +52,4 @@ flowchart LR
 References: 
 - The Postman Team. (2025, November 25). WebSockets vs HTTP: Key differences explained. Postman Blog. https://blog.postman.com/websockets-vs-http-key-differences-explained/
 - West, A. (2026, March 24). *How to build a real-time chat app with WebSockets (and why it works)*. DEV Community. https://dev.to/alanwest/how-to-build-a-real-time-chat-app-with-websockets-and-why-it-works-3m54
+- Amazon Web Services. (2026). What’s the difference between GraphQL and REST? https://aws.amazon.com/compare/the-difference-between-graphql-and-rest/
