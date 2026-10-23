@@ -11,13 +11,18 @@ Project Overview
 
 This project explores how REST, GraphQL, and WebSockets can be used to design a real time chat application. The goal is to compare these technologies, understand how they handle data requests and real time communication, and recommend the most suitable approach for the application.
 
+### Section 1 - REST and GraphQL for Data Requests and Updates
+
+For a real time chat application, both REST and GraphQL can be used to retrieve, send, and manage data between the server and the user. With only a REST API, the service can access or modify data using separate endpoints. It can be used by having endpoints that allow the user to use the common REST API commands such as GET to retrieve messages, POST to send messages, and PUT to get the status of messages, such as if the message is delivered or read.
+
+GraphQL allows users to request all the data they need through a single endpoint instead of multiple endpoints as with REST APIs. Users can specify the fields they want in a query or modify data using a mutation. Similar to how it would be done with REST APIs, a query can be used to request messages, timestamps of messages, or even the sender's information. A mutation can be used to create a new message and send it to the server with all the information of the sender and the contents of the message, or have the mutation mark when a message is marked as delivered or read.
+
+For this kind of application, they can also be used together to retrieve and update information for the user based on what the user wants. Examples of where this could be used to get data requests are when a user needs to log into the system, and REST can be used to retrieve the user's account settings, as it would only happen one time when the user first logs in. GraphQL can then be used when the user opens a conversation where a query can be made to retrieve the conversation's messages, sender's information, and the user's information. Then, when a message is attempting to be sent, the GraphQL mutation can be made to send the information to the server to then be delivered to the recipient.
 
 
 
+### Section 2 - WebSockets for Real-time Communication
 
-
-
-### Section 2
 A real time application requires users to send and receive messages without constantly needing to refresh the page. Without real time communication, the application might have to check the server every couple seconds to see if a new message has arrived. WebSockets can solve this by allowing a continuous two way communication between the client and server. Unlike in traditional HTTP requests, which follow a request and response model, WebSocket's establish a persistent connection that allows both sides to exchange messages whenever necessary. 
 
 WebSocket's work by opening a WebSocket connection through and HTTP upgrade handshake. Once the connection is established, the client and server can exchange messages using a full-duplex communication. For example, when a customer sends a message to a support agent in a chat, the message travels through the WebSocket connection to the server. The server processes the message and forwards it to the appropriate agent. The agent can then respond using the same communication method which allows the customer to receive the reply almost immediately.
@@ -26,6 +31,9 @@ WebSocket's can also support additional real time features like typing indicator
 
 One of the main advantages of WebSocket is that they reduce the need for repeated HTTP polling which can lower communication overhead and improve the responsiveness. However, maintaining many simultaneous connection can consume server memory and require additional infrastructure as the application grows. In addition, the system needs to handle disconnected users, reconnections, and message delivery failures. Despite these challenges, WebSockets are well suited for real time chat applications because they allow messages and notifications to be delivered quickly through a persistent two way connection. 
 
+### Section 3 - Technology Recommendation and Justification
+
 
 References: 
 - The Postman Team. (2025, November 25). WebSockets vs HTTP: Key differences explained. Postman Blog. https://blog.postman.com/websockets-vs-http-key-differences-explained/
+- Amazon Web Services. (2026). What’s the difference between GraphQL and REST? https://aws.amazon.com/compare/the-difference-between-graphql-and-rest/
