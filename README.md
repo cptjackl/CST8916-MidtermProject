@@ -44,3 +44,5 @@ flowchart LR
 
 References: 
 - The Postman Team. (2025, November 25). WebSockets vs HTTP: Key differences explained. Postman Blog. https://blog.postman.com/websockets-vs-http-key-differences-explained/
+
+- West, A. (2026, March 24). How to build a real-time chat app with WebSockets (and why it works). DEV Community. https://dev.to/alanwest/how-to-build-a-real-time-chat-app-with-websockets-and-why-it-works-3m54 
