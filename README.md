@@ -11,8 +11,7 @@ Project Overview
 
 This project explores how REST, GraphQL, and WebSockets can be used to design a real time chat application. The goal is to compare these technologies, understand how they handle data requests and real time communication, and recommend the most suitable approach for the application.
 
-
-
+### Section 1: REST and GraphQL for Data Requests and Updates
 
 
 
@@ -25,6 +24,10 @@ WebSocket's work by opening a WebSocket connection through and HTTP upgrade hand
 WebSocket's can also support additional real time features like typing indicators, online/offline statuses, and message delivery notifications. For example, when a support agent starts typing, the application can send a small event through the WebSocket connection to notify the customer. The same approach can be used to update the conversation when a message has been delivered to read. 
 
 One of the main advantages of WebSocket is that they reduce the need for repeated HTTP polling which can lower communication overhead and improve the responsiveness. However, maintaining many simultaneous connection can consume server memory and require additional infrastructure as the application grows. In addition, the system needs to handle disconnected users, reconnections, and message delivery failures. Despite these challenges, WebSockets are well suited for real time chat applications because they allow messages and notifications to be delivered quickly through a persistent two way connection. 
+
+### Section 3: Technology Recommendation and Justification
+
+### Section 4: System Architecture Diagram
 
 
 References: 
