@@ -27,9 +27,9 @@ One of the main advantages of WebSocket is that they reduce the need for repeate
 
 ### Section 3: Technology Recommendation and Justification
 
-We recommend using WebSockets as the main communication technology for this chat application. WebSockets create a persistent two-way connection, allowing users to send and receive messages instantly without repeatedly polling the server. They also support real-time features such as typing indicators, online status updates, and read receipts. Although WebSockets require connection management and reconnection handling, their responsiveness and low communication overhead make them the best choice for this real-time chat system.
+We recommend using WebSockets as the main communication technology for this chat application. As West (2026) explains, WebSockets establish a persistent, full-duplex connection after an initial HTTP handshake. This allows both users and the server to send messages at any time without creating a new request for every message. WebSockets are therefore more responsive and efficient for chat than polling or long polling, and they can also support features such as typing indicators, online status updates, and read receipts.
 
-Using REST or GraphQL as the primary communication method would be less suitable because both normally rely on separate client requests and server responses. The application would need frequent polling to check for new messages, which can increase network traffic, add delays, and provide a less responsive user experience. GraphQL can request flexible data, but it does not replace the need for a persistent real-time connection unless it is combined with additional subscription technology.
+Using REST or GraphQL as the primary communication method would be less suitable because both normally rely on separate client requests and server responses. The application would need frequent polling to check for new messages, which can create unnecessary traffic, increase server workload, and introduce delays. GraphQL can request flexible data, but it does not provide a persistent two-way connection unless it is combined with a subscription technology. WebSockets do require careful production planning, including authentication, message persistence, automatic reconnection, rate limiting, and a pub/sub layer when multiple server instances are used. These requirements are manageable, and the benefits of immediate two-way communication make WebSockets the best choice for this chat system.
 
 ### Section 4: System Architecture Diagram
 
@@ -44,5 +44,4 @@ flowchart LR
 
 References: 
 - The Postman Team. (2025, November 25). WebSockets vs HTTP: Key differences explained. Postman Blog. https://blog.postman.com/websockets-vs-http-key-differences-explained/
-
-- West, A. (2026, March 24). How to build a real-time chat app with WebSockets (and why it works). DEV Community. https://dev.to/alanwest/how-to-build-a-real-time-chat-app-with-websockets-and-why-it-works-3m54 
+- West, A. (2026, March 24). *How to build a real-time chat app with WebSockets (and why it works)*. DEV Community. https://dev.to/alanwest/how-to-build-a-real-time-chat-app-with-websockets-and-why-it-works-3m54
