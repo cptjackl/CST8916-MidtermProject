@@ -9,7 +9,7 @@ Group Members
 
 Project Overview
 
-This project explores how REST, GraphQL, and WebSockets can be used to design a real time chat application. The goal is to compare these technologies, understand how they handle data requests and real time communication, and recommend the most suitable approach for the application.
+We selected the real-time chat use case because it clearly demonstrates the need for data requests, updates, and instant two-way communication. It also allows us to compare how REST, GraphQL, and WebSockets support a practical application.
 
 ### Section 1 - REST and GraphQL for Data Requests and Updates
 
@@ -31,9 +31,23 @@ WebSocket's can also support additional real time features like typing indicator
 
 One of the main advantages of WebSocket is that they reduce the need for repeated HTTP polling which can lower communication overhead and improve the responsiveness. However, maintaining many simultaneous connection can consume server memory and require additional infrastructure as the application grows. In addition, the system needs to handle disconnected users, reconnections, and message delivery failures. Despite these challenges, WebSockets are well suited for real time chat applications because they allow messages and notifications to be delivered quickly through a persistent two way connection. 
 
-### Section 3 - Technology Recommendation and Justification
+### Section 3: Technology Recommendation and Justification
+
+We recommend using WebSockets as the main communication technology for this chat application. As West (2026) explains, WebSockets establish a persistent, full-duplex connection after an initial HTTP handshake. This allows both users and the server to send messages at any time without creating a new request for every message. WebSockets are therefore more responsive and efficient for chat than polling or long polling, and they can also support features such as typing indicators, online status updates, and read receipts.
+
+Using REST or GraphQL as the primary communication method would be less suitable because both normally rely on separate client requests and server responses. The application would need frequent polling to check for new messages, which can create unnecessary traffic, increase server workload, and introduce delays. GraphQL can request flexible data, but it does not provide a persistent two-way connection unless it is combined with a subscription technology. The benefits of immediate two-way communication make WebSockets the best choice for this chat system.
+
+### Section 4: System Architecture Diagram
+
+```mermaid
+flowchart LR
+    User1[User 1 Client] <--> WebSocket[WebSocket Server]
+    User2[User 2 Client] <--> WebSocket
+    WebSocket --> Chat[Chat Service]
+    Chat --> Database[(Chat Database)]
+```
 
 
 References: 
 - The Postman Team. (2025, November 25). WebSockets vs HTTP: Key differences explained. Postman Blog. https://blog.postman.com/websockets-vs-http-key-differences-explained/
-- Amazon Web Services. (2026). What’s the difference between GraphQL and REST? https://aws.amazon.com/compare/the-difference-between-graphql-and-rest/
+- West, A. (2026, March 24). *How to build a real-time chat app with WebSockets (and why it works)*. DEV Community. https://dev.to/alanwest/how-to-build-a-real-time-chat-app-with-websockets-and-why-it-works-3m54
