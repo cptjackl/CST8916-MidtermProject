@@ -39,10 +39,10 @@ Using REST or GraphQL as the primary communication method would be less suitable
 
 ```mermaid
 flowchart LR
-    User1[User 1 Client] <--> WebSocket[WebSocket Server]
-    User2[User 2 Client] <--> WebSocket
-    WebSocket --> Chat[Chat Service]
-    Chat --> Database[(Chat Database)]
+    User1[User 1 Client] <-->|Messages, typing, and status updates| WebSocket[WebSocket Server]
+    User2[User 2 Client] <-->|Messages, typing, and status updates| WebSocket
+    WebSocket <-->|Routes chat events| Chat[Chat Service]
+    Chat <-->|Stores and retrieves messages| Database[(Chat Database)]
 ```
 
 
