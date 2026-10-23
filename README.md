@@ -27,6 +27,8 @@ One of the main advantages of WebSocket is that they reduce the need for repeate
 
 ### Section 3: Technology Recommendation and Justification
 
+We recommend using WebSockets as the main communication technology for this chat application. WebSockets create a persistent two-way connection, allowing users to send and receive messages instantly without repeatedly polling the server. They also support real-time features such as typing indicators, online status updates, and read receipts. Although WebSockets require connection management and reconnection handling, their responsiveness and low communication overhead make them the best choice for this real-time chat system.
+
 ### Section 4: System Architecture Diagram
 
 ```mermaid
