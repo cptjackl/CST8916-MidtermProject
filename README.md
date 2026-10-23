@@ -1,4 +1,9 @@
-# CST8916-MidtermProject
+# CST8916 – Remote Data and Real-time Applications
+# Midterm Project: Designing a Real-time Application with REST, GraphQL, and WebSockets
+#Students: 
+  - Azubair Dawd
+  - Jack Loder
+  - Tyler Tsang
 
 
 
