@@ -1,10 +1,15 @@
-# CST8916 – Remote Data and Real-time Applications
-# Midterm Project: Designing a Real-time Application with REST, GraphQL, and WebSockets
-#Students: 
-  - Azubair Dawd
-  - Jack Loder
-  - Tyler Tsang
+CST8916 – Remote Data and Real-time Applications
 
+Midterm Project: Designing a Real-time Application with REST, GraphQL, and WebSockets
+
+Group Members
+- Azubair Dawd
+- Jack Loder
+- Tyler Tsang
+
+Project Overview
+
+This project explores how REST, GraphQL, and WebSockets can be used to design a real time chat application. The goal is to compare these technologies, understand how they handle data requests and real time communication, and recommend the most suitable approach for the application.
 
 
 
