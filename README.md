@@ -1,0 +1,31 @@
+CST8916 – Remote Data and Real-time Applications
+
+Midterm Project: Designing a Real-time Application with REST, GraphQL, and WebSockets
+
+Group Members
+- Azubair Dawd
+- Jack Loder
+- Tyler Tsang
+
+Project Overview
+
+This project explores how REST, GraphQL, and WebSockets can be used to design a real time chat application. The goal is to compare these technologies, understand how they handle data requests and real time communication, and recommend the most suitable approach for the application.
+
+
+
+
+
+
+
+### Section 2
+A real time application requires users to send and receive messages without constantly needing to refresh the page. Without real time communication, the application might have to check the server every couple seconds to see if a new message has arrived. WebSockets can solve this by allowing a continuous two way communication between the client and server. Unlike in traditional HTTP requests, which follow a request and response model, WebSocket's establish a persistent connection that allows both sides to exchange messages whenever necessary. 
+
+WebSocket's work by opening a WebSocket connection through and HTTP upgrade handshake. Once the connection is established, the client and server can exchange messages using a full-duplex communication. For example, when a customer sends a message to a support agent in a chat, the message travels through the WebSocket connection to the server. The server processes the message and forwards it to the appropriate agent. The agent can then respond using the same communication method which allows the customer to receive the reply almost immediately.
+
+WebSocket's can also support additional real time features like typing indicators, online/offline statuses, and message delivery notifications. For example, when a support agent starts typing, the application can send a small event through the WebSocket connection to notify the customer. The same approach can be used to update the conversation when a message has been delivered to read. 
+
+One of the main advantages of WebSocket is that they reduce the need for repeated HTTP polling which can lower communication overhead and improve the responsiveness. However, maintaining many simultaneous connection can consume server memory and require additional infrastructure as the application grows. In addition, the system needs to handle disconnected users, reconnections, and message delivery failures. Despite these challenges, WebSockets are well suited for real time chat applications because they allow messages and notifications to be delivered quickly through a persistent two way connection. 
+
+
+References: 
+- The Postman Team. (2025, November 25). WebSockets vs HTTP: Key differences explained. Postman Blog. https://blog.postman.com/websockets-vs-http-key-differences-explained/
