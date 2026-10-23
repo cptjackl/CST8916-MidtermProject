@@ -16,7 +16,7 @@ We selected the real-time chat use case because it clearly demonstrates the need
 
 
 
-### Section 2
+### Section 2: WebSockets for Real-time Communication
 A real time application requires users to send and receive messages without constantly needing to refresh the page. Without real time communication, the application might have to check the server every couple seconds to see if a new message has arrived. WebSockets can solve this by allowing a continuous two way communication between the client and server. Unlike in traditional HTTP requests, which follow a request and response model, WebSocket's establish a persistent connection that allows both sides to exchange messages whenever necessary. 
 
 WebSocket's work by opening a WebSocket connection through and HTTP upgrade handshake. Once the connection is established, the client and server can exchange messages using a full-duplex communication. For example, when a customer sends a message to a support agent in a chat, the message travels through the WebSocket connection to the server. The server processes the message and forwards it to the appropriate agent. The agent can then respond using the same communication method which allows the customer to receive the reply almost immediately.
