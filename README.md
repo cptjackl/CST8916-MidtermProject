@@ -9,7 +9,7 @@ Group Members
 
 Project Overview
 
-This project explores how REST, GraphQL, and WebSockets can be used to design a real time chat application. The goal is to compare these technologies, understand how they handle data requests and real time communication, and recommend the most suitable approach for the application.
+We selected the real-time chat use case because it clearly demonstrates the need for data requests, updates, and instant two-way communication. It also allows us to compare how REST, GraphQL, and WebSockets support a practical application.
 
 ### Section 1: REST and GraphQL for Data Requests and Updates
 
