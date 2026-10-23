@@ -29,6 +29,8 @@ One of the main advantages of WebSocket is that they reduce the need for repeate
 
 We recommend using WebSockets as the main communication technology for this chat application. WebSockets create a persistent two-way connection, allowing users to send and receive messages instantly without repeatedly polling the server. They also support real-time features such as typing indicators, online status updates, and read receipts. Although WebSockets require connection management and reconnection handling, their responsiveness and low communication overhead make them the best choice for this real-time chat system.
 
+Using REST or GraphQL as the primary communication method would be less suitable because both normally rely on separate client requests and server responses. The application would need frequent polling to check for new messages, which can increase network traffic, add delays, and provide a less responsive user experience. GraphQL can request flexible data, but it does not replace the need for a persistent real-time connection unless it is combined with additional subscription technology.
+
 ### Section 4: System Architecture Diagram
 
 ```mermaid
