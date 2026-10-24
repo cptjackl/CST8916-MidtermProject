@@ -47,9 +47,13 @@ flowchart LR
 ### Contribution Statement: 
 - Azubair Dawd: Section 2
 - Jack Loder: Section 3,4 and presentation
-- Tyler Tsang: Section 1
+- Tyler Tsang: Section 1### Video
 
-References: 
+
+### Video 
+Youtube link: https://youtu.be/DiMK0lr7uwY
+
+### References: 
 - The Postman Team. (2025, November 25). WebSockets vs HTTP: Key differences explained. Postman Blog. https://blog.postman.com/websockets-vs-http-key-differences-explained/
 - West, A. (2026, March 24). *How to build a real-time chat app with WebSockets (and why it works)*. DEV Community. https://dev.to/alanwest/how-to-build-a-real-time-chat-app-with-websockets-and-why-it-works-3m54
 - Amazon Web Services. (2026). What’s the difference between GraphQL and REST? https://aws.amazon.com/compare/the-difference-between-graphql-and-rest/
