@@ -44,14 +44,14 @@ flowchart LR
     WebSocket <-->|Routes chat events| Chat[Node.js and Express<br/>Chat Service]
     Chat <-->|Stores and retrieves messages| Database[(Chat Database)]
 ```
+
+### Video 
+Youtube link: https://youtu.be/DiMK0lr7uwY
+
 ### Contribution Statement: 
 - Azubair Dawd: Section 2
 - Jack Loder: Section 3,4 and presentation
 - Tyler Tsang: Section 1### Video
-
-
-### Video 
-Youtube link: https://youtu.be/DiMK0lr7uwY
 
 ### References: 
 - The Postman Team. (2025, November 25). WebSockets vs HTTP: Key differences explained. Postman Blog. https://blog.postman.com/websockets-vs-http-key-differences-explained/
